@@ -1,4 +1,5 @@
 Exercise 1: Loops
 Exercise 2: ASCII TAble 
 Exercise 3: Bit Counting Exercise 4: Character Counting 
-Exercise 5: REverse Digits 
+Exercise 4: Character Counting: Count Vowels in a String
+Exercise 5: Reverse Digits 
