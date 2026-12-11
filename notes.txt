@@ -1,0 +1,4 @@
+Exercise 1: Loops
+Exercise 2: ASCII TAble 
+Exercise 3: Bit Counting Exercise 4: Character Counting 
+Exercise 5: REverse Digits 
