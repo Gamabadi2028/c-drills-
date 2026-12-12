@@ -1,7 +1,14 @@
 #include <stdio.h>
-int main() {
-    int n = 10, sum = 0;
-    for (int i = 2; i <= n; i += 2) sum += i;
-    printf("Sum of evens up to %d: %d\n", n, sum);
-    return 0;
+
+main() {
+    int i, n = 15, sum;
+    sum = 0; 
+    for (int i = 2; i <= n; i += 2 ) 
+    sum += i;
+     {
+        
+        printf("Sum of even numbers from 1 to %d is %d\n", n, sum);
+    
+    }
+return 0;
 }
