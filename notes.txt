@@ -1,5 +1,5 @@
 Exercise 1: Loops /*done*/
 Exercise 2: ASCII Table  /*done*/
-Exercise 3: Bit Counting Exercise 4: Character Counting 
+Exercise 3: Bit Counting 
 Exercise 4: Character Counting: Count Vowels in a String
 Exercise 5: Reverse Digits 
