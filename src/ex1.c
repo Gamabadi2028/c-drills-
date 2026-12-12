@@ -3,7 +3,7 @@
 main() {
     int i, n = 15, sum;
     sum = 0; 
-    for (int i = 2; i <= n; i += 2 ) 
+    for (i = 2; i <= n; i += 2 ) 
     sum += i;
      {
         
